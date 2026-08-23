@@ -1,0 +1,163 @@
+.decode-audio-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px 20px;
+  color: #ffffff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  text-align: center;
+  position: relative;
+}
+
+.back-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #2dd4bf;
+  border: none;
+  color: #0b1220;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.back-btn:hover {
+  background: #26c0ac;
+}
+
+.decode-audio-page h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.audio-drop-zone {
+  border: 2px dashed #2a2f3a;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.audio-drop-zone:hover {
+  border-color: #2dd4bf;
+}
+
+.audio-drop-zone p {
+  color: #9aa3af;
+  margin: 0;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.audio-password-field {
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.audio-password-field label {
+  display: block;
+  color: #9aa3af;
+  font-size: 13px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.audio-password-field input {
+  width: 100%;
+  padding: 14px 16px;
+  background: #0d0f14;
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.audio-password-field input:focus {
+  border-color: #2dd4bf;
+}
+
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.eye-icon:hover {
+  opacity: 1;
+}
+
+.audio-error-text {
+  color: #f87171;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.audio-embed-btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.audio-embed-btn button {
+  width: 100%;
+  padding: 16px;
+  background: #2dd4bf;
+  color: #0b1220;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.audio-embed-btn button:hover {
+  background: #26c0ac;
+}
+
+.audio-embed-btn button:disabled {
+  background: #9ca3af;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.audio-result-box {
+  margin-top: 20px;
+  background: #171a21;
+  border: 1px solid #2dd4bf;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.audio-result-box p {
+  color: #9aa3af;
+  margin-bottom: 10px;
+}
+
+.secret-message {
+  color: #2dd4bf;
+  font-weight: 600;
+  font-size: 16px;
+  word-break: break-word;
+}

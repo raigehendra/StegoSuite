@@ -1,0 +1,73 @@
+.eval-form {
+  max-width: 640px;
+  margin: 0 auto;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #ffffff;
+}
+
+.eval-field {
+  text-align: left;
+  background: #171a21;
+  border: 1px solid #232733;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.eval-field label {
+  display: block;
+  color: #9aa3af;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.eval-field input[type="file"] {
+  width: 100%;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.eval-field textarea {
+  width: 100%;
+  background: #0d0f14;
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  padding: 14px;
+  color: #ffffff;
+  font-size: 15px;
+  resize: vertical;
+  outline: none;
+}
+
+.eval-field textarea:focus {
+  border-color: #2dd4bf;
+}
+
+.eval-error {
+  color: #f87171;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.eval-btn {
+  width: 100%;
+  padding: 16px;
+  background: #2dd4bf;
+  color: #0b1220;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.eval-btn:hover {
+  background: #26c0ac;
+}
+
+.eval-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

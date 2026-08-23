@@ -1,0 +1,121 @@
+.metric-card {
+  background: #171a21;
+  border: 1px solid #2a2f3a;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  text-align: left;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #ffffff;
+}
+
+.metric-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #232733;
+  padding-bottom: 12px;
+}
+
+.metric-card-header h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+  color: #2dd4bf;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge-good {
+  background: rgba(45, 212, 191, 0.15);
+  color: #2dd4bf;
+}
+
+.badge-ok {
+  background: rgba(250, 204, 21, 0.15);
+  color: #facc15;
+}
+
+.badge-poor {
+  background: rgba(248, 113, 113, 0.15);
+  color: #f87171;
+}
+
+.badge-neutral {
+  background: rgba(154, 163, 175, 0.15);
+  color: #9aa3af;
+}
+
+.metric-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.metric-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #1d212b;
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+.metric-label {
+  color: #9aa3af;
+  font-size: 14px;
+}
+
+.metric-value {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Courier New", monospace;
+}
+
+.metric-note {
+  margin: 4px 0 0;
+  color: #5a6272;
+  font-size: 12.5px;
+  font-style: italic;
+}
+
+.metric-auto-note {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  background: rgba(45, 212, 191, 0.08);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  border-radius: 10px;
+  color: #2dd4bf;
+  font-size: 13px;
+}
+
+.metric-chart-toggle {
+  margin-top: 8px;
+  align-self: flex-start;
+  background: transparent;
+  border: 1px solid #2a2f3a;
+  color: #9aa3af;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.metric-chart-toggle:hover {
+  border-color: #2dd4bf;
+  color: #2dd4bf;
+}

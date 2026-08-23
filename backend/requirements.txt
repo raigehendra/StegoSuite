@@ -1,0 +1,26 @@
+# --- Web framework ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# --- File upload / form handling (needed for UploadFile, Form) ---
+python-multipart>=0.0.9
+
+# --- Data validation ---
+pydantic>=2.6
+email-validator>=2.1        # needed for pydantic EmailStr
+
+# --- Database (MongoDB, used via configuration.py) ---
+pymongo>=4.6
+
+# --- Password hashing ---
+bcrypt>=4.1
+
+# --- AES encryption for embedded messages ---
+cryptography>=42.0
+
+# --- Image steganography (DWT + QIM) ---
+PyWavelets>=1.4
+numpy>=1.24
+opencv-python-headless>=4.8
+# --- Environment configuration ---
+python-dotenv>=1.0

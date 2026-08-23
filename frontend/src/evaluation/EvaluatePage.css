@@ -1,0 +1,87 @@
+.evaluate-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #ffffff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  text-align: center;
+}
+
+.evaluate-page h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.evaluate-subtitle {
+  color: #9aa3af;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.evaluate-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.evaluate-tab {
+  background: transparent;
+  border: 1px solid #2a2f3a;
+  color: #9aa3af;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.evaluate-tab:hover {
+  border-color: #2dd4bf;
+  color: #ffffff;
+}
+
+.evaluate-tab.active {
+  background: #2dd4bf;
+  border-color: #2dd4bf;
+  color: #0b1220;
+}
+
+.evaluate-content {
+  text-align: left;
+}
+
+
+
+.evaluate-back-btn {
+  position: fixed;
+  top: 20px;
+  left: 24px;
+  z-index: 1000;
+  background: #2dd4bf;
+  border: none;
+  color: #0b1220;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.evaluate-back-btn:hover {
+  background: #26c0ac;
+}
+
+@media (max-width: 700px) {
+  .evaluate-page {
+    padding: 72px 20px 32px;
+  }
+
+  .evaluate-back-btn {
+    top: 14px;
+    left: 14px;
+  }
+}

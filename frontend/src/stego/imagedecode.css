@@ -1,0 +1,159 @@
+.decode {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 40px 32px;
+  color: #ffffff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  text-align: center;
+  background: #171a21;
+  border: 1px solid #232733;
+  border-radius: 20px;
+  position: relative;
+}
+
+.back-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #2dd4bf;
+  border: none;
+  color: #0b1220;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.back-btn:hover {
+  background: #26c0ac;
+}
+
+.decode h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.stegoimg {
+  border: 2px dashed #2dd4bf;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 24px;
+  cursor: pointer;
+  background: rgba(45, 212, 191, 0.05);
+}
+
+.stegoimg:hover {
+  border-color: #26c0ac;
+}
+
+.stegoimg p {
+  color: #9aa3af;
+  font-size: 16px;
+  margin: 0;
+}
+
+.password {
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.password label {
+  display: block;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.password input {
+  width: 100%;
+  padding: 14px 16px;
+  background: #0d0f14;
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 15px;
+  outline: none;
+}
+
+.password input:focus {
+  border-color: #2dd4bf;
+}
+
+.password-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.eye-icon:hover {
+  opacity: 1;
+}
+
+.error-text {
+  color: #f87171;
+  font-size: 14px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.decode > button[type="button"]:not(.back-btn) {
+  width: 100%;
+  padding: 16px;
+  background: #2dd4bf;
+  color: #0b1220;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.decode > button[type="button"]:not(.back-btn):hover {
+  background: #26c0ac;
+}
+
+.decode > button[type="button"]:not(.back-btn):disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.result-box {
+  margin-top: 20px;
+  background: #0d0f14;
+  border: 1px solid #2dd4bf;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.result-box p {
+  margin: 0 0 8px 0;
+  color: #9aa3af;
+}
+
+.secret-message {
+  color: #2dd4bf;
+  font-weight: 600;
+  font-size: 16px;
+  word-break: break-word;
+}
